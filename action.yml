@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & LGPD Art. 46 & ANPD Auditor"
-description: "Audita cabeçalhos HTTP de segurança e conformidade LGPD Art. 46 / ANPD."
+name: "TAVARDT: Auditor HTTP de Segurança, LGPD Art. 46 & ANPD"
+description: "Audita cabeçalhos HTTP, HSTS, CSP e exposição de servidor segundo o Art. 46 da LGPD e a ANPD."
 author: "TAVARDT"
 branding:
   icon: "shield"
