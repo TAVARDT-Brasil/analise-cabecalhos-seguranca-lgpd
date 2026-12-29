@@ -30,15 +30,15 @@ LGPD (Lei nº 13.709/2018, Art. 46: medidas de segurança técnicas) e diretrize
 ## 2. Uso Rápido (CLI Zero Dependências)
 
 ```bash
-python scanner.py https://ag.tavardt.com/br/
-python scanner.py https://ag.tavardt.com/br/ --markdown --strict
+python scanner.py https://seu-site.com.br
+python scanner.py https://seu-site.com.br --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: Auditor HTTP de Segurança & LGPD Art. 46 & ANPD
 ==============================================================
-  Alvo: https://ag.tavardt.com/br/
+  Alvo: https://seu-site.com.br
   Score:  [####################] 100/100 (Nota A+)
   Status: CONFORME (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-Brasil/analise-cabecalhos-seguranca-lgpd@v1
         with:
-          target: https://ag.tavardt.com/br/
+          target: https://seu-site.com.br
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Use a Action com `strict: "true"` (padrão). Qualquer resposta HTTP com pontuaç
 ## Links Úteis
 
 * **Analisador Web Gratuito:** https://tools.tavardt.com/br/analise-cabecalhos-seguranca/
-* **Portal Corporativo:** https://ag.tavardt.com/br/
+* **Portal Corporativo:** https://seu-site.com.br
 * **Contato Técnico:** https://ag.tavardt.com/br/contato/
 
 ***
