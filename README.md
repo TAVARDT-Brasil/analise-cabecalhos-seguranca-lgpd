@@ -6,7 +6,7 @@
 
 # Auditor de Cabeçalhos HTTP & LGPD Art. 46 & ANPD
 
-[![CI](https://github.com/TAVARDT-Brasil/http-security-scanner-br/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Brasil/http-security-scanner-br/actions/workflows/ci.yml)
+[![CI](https://github.com/TAVARDT-Brasil/analise-cabecalhos-seguranca-lgpd/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Brasil/analise-cabecalhos-seguranca-lgpd/actions/workflows/ci.yml)
 [![TAVARDT Diagnóstico Web](https://img.shields.io/badge/TAVARDT-Diagn%C3%B3stico%20Web-1e00ff.svg)](https://tools.tavardt.com/br/analise-cabecalhos-seguranca/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -56,7 +56,7 @@ jobs:
   http-security:
     runs-on: ubuntu-latest
     steps:
-      - uses: TAVARDT-Brasil/http-security-scanner-br@v1
+      - uses: TAVARDT-Brasil/analise-cabecalhos-seguranca-lgpd@v1
         with:
           target: https://ag.tavardt.com/br/
           strict: "true"
