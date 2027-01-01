@@ -109,4 +109,4 @@ Use a Action com `strict: "true"` (padrão). Qualquer resposta HTTP com pontuaç
 
 Distribuído sob a Licença MIT. Consulte [LICENSE](LICENSE).
 
-© 2027 TAVARDT.
+© 2027 TAVARDT. Todos os direitos reservados.
